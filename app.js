@@ -7,7 +7,7 @@ const CONFIG = {
   currency: '$',
   // Maintenance mode configuration
   maintenance: {
-    enabled: true,
+    enabled: false,
     message: 'Hoy cerrado, en preparación para la fiesta del cordero. Gracias!',
   },
   // Operating hours configuration

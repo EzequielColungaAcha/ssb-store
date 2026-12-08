@@ -22,7 +22,7 @@ const CONFIG = {
   },
   // Combos configuration
   combos: {
-    enabled: false, // set to false to hide all combos
+    enabled: true, // set to false to hide all combos
   },
   // Delivery configuration
   delivery: {

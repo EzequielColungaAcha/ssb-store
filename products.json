@@ -1,9 +1,17 @@
 [
   {
+    "id": "d064e696-5786-4992-beb8-61f01b53836c",
+    "name": "Agua",
+    "description": "Botella de 600cc de agua marca \"Aguas de Pila\"",
+    "price": 1500,
+    "category": "bebidas",
+    "ingredients": []
+  },
+  {
     "id": "73fe3ac5-efd2-4c38-bbc0-7f265a2ee4ee",
     "name": "Coca-Cola 600cc",
     "description": "Botella de Coca-Cola de 600cc",
-    "price": 3500,
+    "price": 2500,
     "category": "bebidas",
     "ingredients": []
   },
@@ -11,7 +19,7 @@
     "id": "b2882f44-70da-47f1-a98d-fad839ef5252",
     "name": "Fanta 600cc",
     "description": "Botella de Fanta de 600cc",
-    "price": 3500,
+    "price": 2500,
     "category": "bebidas",
     "ingredients": []
   },
@@ -19,7 +27,7 @@
     "id": "4f825915-1efb-4831-9e26-186de6cf24fa",
     "name": "Sprite 600cc",
     "description": "Botella de Sprite de 600cc",
-    "price": 3500,
+    "price": 2500,
     "category": "bebidas",
     "ingredients": []
   },
@@ -31,20 +39,20 @@
     "category": "hamburguesas",
     "ingredients": [
       {
-        "id": "36a898c0-1470-4ec5-b87a-6ce62ae0056b",
-        "name": "Cebolla"
-      },
-      {
-        "id": "087b0600-8390-411e-9d12-3b707276c218",
-        "name": "Queso Cheddar"
-      },
-      {
         "id": "ea444722-e696-4e55-9052-91bb85c211fd",
         "name": "Tomate"
       },
       {
         "id": "c8b6d0c1-f19c-4ea3-8bea-26c54f8f0403",
         "name": "Lechuga"
+      },
+      {
+        "id": "087b0600-8390-411e-9d12-3b707276c218",
+        "name": "Queso Cheddar"
+      },
+      {
+        "id": "36a898c0-1470-4ec5-b87a-6ce62ae0056b",
+        "name": "Cebolla"
       },
       {
         "id": "53cf66ac-5fe7-404f-b4a5-58e0d6124a36",
@@ -60,6 +68,10 @@
     "category": "hamburguesas",
     "ingredients": [
       {
+        "id": "c8b6d0c1-f19c-4ea3-8bea-26c54f8f0403",
+        "name": "Lechuga"
+      },
+      {
         "id": "53cf66ac-5fe7-404f-b4a5-58e0d6124a36",
         "name": "Salsa Mil Islas"
       },
@@ -70,10 +82,6 @@
       {
         "id": "087b0600-8390-411e-9d12-3b707276c218",
         "name": "Queso Cheddar"
-      },
-      {
-        "id": "c8b6d0c1-f19c-4ea3-8bea-26c54f8f0403",
-        "name": "Lechuga"
       }
     ]
   },
@@ -81,28 +89,28 @@
     "id": "041c5b59-0fb2-480e-b6b1-8dd17d97d1f3",
     "name": "Americana Triple",
     "description": "Pan de papa, triple paty, cuádruple queso cheddar, lechuga, tomate, cebolla brunoise y salsa mil islas.",
-    "price": 12500,
+    "price": 13000,
     "category": "hamburguesas",
     "ingredients": [
       {
-        "id": "36a898c0-1470-4ec5-b87a-6ce62ae0056b",
-        "name": "Cebolla"
-      },
-      {
-        "id": "ea444722-e696-4e55-9052-91bb85c211fd",
-        "name": "Tomate"
+        "id": "087b0600-8390-411e-9d12-3b707276c218",
+        "name": "Queso Cheddar"
       },
       {
         "id": "53cf66ac-5fe7-404f-b4a5-58e0d6124a36",
         "name": "Salsa Mil Islas"
       },
       {
+        "id": "ea444722-e696-4e55-9052-91bb85c211fd",
+        "name": "Tomate"
+      },
+      {
         "id": "c8b6d0c1-f19c-4ea3-8bea-26c54f8f0403",
         "name": "Lechuga"
       },
       {
-        "id": "087b0600-8390-411e-9d12-3b707276c218",
-        "name": "Queso Cheddar"
+        "id": "36a898c0-1470-4ec5-b87a-6ce62ae0056b",
+        "name": "Cebolla"
       }
     ]
   },
@@ -114,16 +122,16 @@
     "category": "hamburguesas",
     "ingredients": [
       {
-        "id": "53cf66ac-5fe7-404f-b4a5-58e0d6124a36",
-        "name": "Salsa Mil Islas"
+        "id": "615ee179-649f-4de5-823b-0c605faf75af",
+        "name": "Topping: Bacon Jam"
       },
       {
         "id": "087b0600-8390-411e-9d12-3b707276c218",
         "name": "Queso Cheddar"
       },
       {
-        "id": "615ee179-649f-4de5-823b-0c605faf75af",
-        "name": "Topping: Bacon Jam"
+        "id": "53cf66ac-5fe7-404f-b4a5-58e0d6124a36",
+        "name": "Salsa Mil Islas"
       }
     ]
   },
@@ -148,26 +156,18 @@
     "id": "16df83a7-c59e-44dc-8952-8d1c7924a209",
     "name": "Bacon Jam Triple",
     "description": "Pan de papa, triple paty, cuádruple queso cheddar, bacon jam (panceta ahumada caramelizada con miel y cebolla) y salsa mil islas.",
-    "price": 13500,
+    "price": 14000,
     "category": "hamburguesas",
     "ingredients": [
       {
-        "id": "53cf66ac-5fe7-404f-b4a5-58e0d6124a36",
-        "name": "Salsa Mil Islas"
-      },
-      {
         "id": "087b0600-8390-411e-9d12-3b707276c218",
         "name": "Queso Cheddar"
+      },
+      {
+        "id": "53cf66ac-5fe7-404f-b4a5-58e0d6124a36",
+        "name": "Salsa Mil Islas"
       }
     ]
-  },
-  {
-    "id": "27f43256-62f6-4a1b-a8fa-e4f266790fd6",
-    "name": "Chester",
-    "description": "Pan de molde, un paty, doble queso cheddar.",
-    "price": 7000,
-    "category": "hamburguesas",
-    "ingredients": []
   },
   {
     "id": "a002d068-e9cb-4d1d-9331-abc4a3e2b865",
@@ -199,29 +199,12 @@
     "id": "86629828-82bf-4ce1-803f-e315f4bcb3ab",
     "name": "Clásica Triple",
     "description": "Pan de Papa, triple paty, cuádruple queso cheddar.",
-    "price": 11500,
+    "price": 12000,
     "category": "hamburguesas",
     "ingredients": [
       {
         "id": "087b0600-8390-411e-9d12-3b707276c218",
         "name": "Queso Cheddar"
-      }
-    ]
-  },
-  {
-    "id": "2366deaf-4299-43da-a493-3a49d061c7c2",
-    "name": "Le'Blu",
-    "description": "Pan de papa, doble paty, triple queso cheddar, queso azul, cebolla grillada en conjunto con el paty.",
-    "price": 10500,
-    "category": "hamburguesas",
-    "ingredients": [
-      {
-        "id": "087b0600-8390-411e-9d12-3b707276c218",
-        "name": "Queso Cheddar"
-      },
-      {
-        "id": "aeb0076a-3d1b-47ae-923c-ed5b8869f93e",
-        "name": "Queso Azul"
       }
     ]
   },
@@ -255,7 +238,7 @@
     "id": "303177b3-7242-4e17-abad-4f2b47c3dac1",
     "name": "Oklahoma Triple",
     "description": "Pan de papa, triple paty, cuádruple queso cheddar, cebolla grillada en conjunto con el paty.",
-    "price": 12500,
+    "price": 13000,
     "category": "hamburguesas",
     "ingredients": [
       {
@@ -268,20 +251,20 @@
     "id": "dbd5d8f4-4cde-4e02-94df-b09d93302f62",
     "name": "Palta",
     "description": "Pan de papa, doble paty, triple queso cheddar, salsa de palta (palta, albahaca y ajo) y un huevo.",
-    "price": 10500,
+    "price": 10000,
     "category": "hamburguesas",
     "ingredients": [
       {
-        "id": "087b0600-8390-411e-9d12-3b707276c218",
-        "name": "Queso Cheddar"
+        "id": "ca33127c-12ba-4399-9e89-02eab2327282",
+        "name": "Huevo"
       },
       {
         "id": "bb1df0b3-8b6c-4fd4-b539-ef214fcb214d",
         "name": "Topping: Palta"
       },
       {
-        "id": "ca33127c-12ba-4399-9e89-02eab2327282",
-        "name": "Huevo"
+        "id": "087b0600-8390-411e-9d12-3b707276c218",
+        "name": "Queso Cheddar"
       }
     ]
   },
@@ -289,16 +272,16 @@
     "id": "49590dc3-e0ed-4edf-a40f-15464dc5d541",
     "name": "Palta Simple",
     "description": "Pan de papa, un único paty, doble queso cheddar, salsa de palta (palta, albahaca y ajo) y un huevo.",
-    "price": 8500,
+    "price": 8000,
     "category": "hamburguesas",
     "ingredients": [
       {
-        "id": "087b0600-8390-411e-9d12-3b707276c218",
-        "name": "Queso Cheddar"
-      },
-      {
         "id": "ca33127c-12ba-4399-9e89-02eab2327282",
         "name": "Huevo"
+      },
+      {
+        "id": "087b0600-8390-411e-9d12-3b707276c218",
+        "name": "Queso Cheddar"
       }
     ]
   },
@@ -320,33 +303,24 @@
     ]
   },
   {
-    "id": "d923b91f-a79a-4bdc-8ddd-21fc18cd685c",
-    "name": "Stacker",
-    "description": "Pan de Papa, Patties y Queso Cheddar, cuánto?\nEso lo decidís vos! Cada paty lleva su propio queso cheddar.",
-    "price": 4000,
-    "category": "hamburguesas",
-    "ingredients": [
-      {
-        "id": "b12629ae-b101-48c5-8fb5-040e2d79e7f4",
-        "name": "Paty",
-        "is_variable": true,
-        "min_quantity": 4,
-        "max_quantity": 10,
-        "default_quantity": 4,
-        "price_per_unit": 2500
-      },
-      {
-        "id": "087b0600-8390-411e-9d12-3b707276c218",
-        "name": "Queso Cheddar"
-      }
-    ]
-  },
-  {
     "id": "0daec5fb-4458-4cf8-b920-28c04a6067df",
     "name": "Papas Fritas",
     "description": "Porción de Papas Fritas",
     "price": 4000,
     "category": "papas fritas",
     "ingredients": []
+  },
+  {
+    "id": "8358f314-7616-4c4c-ba5a-f44021d8288c",
+    "name": "Papas Fritas con Cheddar y Bacon",
+    "description": "Porción de Papas Fritas con Cheddar y Bacon",
+    "price": 7500,
+    "category": "papas fritas",
+    "ingredients": [
+      {
+        "id": "072fe1ad-f793-4a52-91d0-bba1ed600a85",
+        "name": "Cheddar Líquido"
+      }
+    ]
   }
 ]

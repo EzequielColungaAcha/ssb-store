@@ -7,18 +7,18 @@ const CONFIG = {
   currency: '$',
   // Maintenance mode configuration
   maintenance: {
-    enabled: true,
+    enabled: false,
     message: 'Hoy cerrado, mañana abro. Gracias y Felíz Navidad!',
   },
   // Operating hours configuration
   operatingHours: {
     enabled: true,
-    startHour: 19, // 8 PM
+    startHour: 20, // 8 PM
     endHour: 23, // Midnight (use 24 for midnight, or 0 for next day)
     timezone: 'America/Argentina/Buenos_Aires',
     // Days of the week (0 = Sunday, 1 = Monday, ..., 6 = Saturday)
     // Example: [4, 5, 6] = Thursday, Friday, Saturday
-    operatingDays: [5, 6, 0, 1, 2, 3], // All days by default
+    operatingDays: [5, 6, 0, 1, 2, 3, 4], // All days by default
   },
   // Combos configuration
   combos: {

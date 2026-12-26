@@ -929,16 +929,58 @@ function renderCombosGrid() {
   });
 }
 
+function resolveComboSlotProduct(slot) {
+  const products = slot?.products || [];
+  return (
+    products.find((product) => product.id === slot.default_product_id) ||
+    products[0] ||
+    null
+  );
+}
+
+function buildComboSelection(slot, product) {
+  const variableIngredients = [];
+  if (product?.ingredients) {
+    product.ingredients
+      .filter((ing) => ing.is_variable)
+      .forEach((ing) => {
+        variableIngredients.push({
+          id: ing.id,
+          name: ing.name,
+          quantity: ing.default_quantity ?? 1,
+          pricePerUnit: ing.price_per_unit ?? 0,
+        });
+      });
+  }
+
+  return {
+    slotId: slot.id,
+    slotName: slot.name,
+    productId: product?.id ?? '',
+    productName: product?.name ?? '',
+    productPrice: product?.price ?? 0,
+    removedIngredients: [],
+    variableIngredients,
+  };
+}
+
+function getDefaultComboSelections(combo) {
+  const selections = [];
+  for (const slot of combo.slots) {
+    const product = resolveComboSlotProduct(slot);
+    const quantity = slot.quantity ?? 1;
+    for (let i = 0; i < quantity; i++) {
+      selections.push(buildComboSelection(slot, product));
+    }
+  }
+  return selections;
+}
+
 // Get display price for combo
 function getComboDisplayPrice(combo) {
-  if (combo.price_type === 'fixed') {
-    return formatPrice(combo.fixed_price || 0);
-  }
-  // For calculated, show discount
-  if (combo.discount_type === 'percentage') {
-    return `-${combo.discount_value}%`;
-  }
-  return `-${formatPrice(combo.discount_value || 0)}`;
+  return formatPrice(
+    calculateComboPrice(combo, getDefaultComboSelections(combo))
+  );
 }
 
 // Calculate actual combo price based on selections
@@ -1177,40 +1219,7 @@ function closeCustomizeModal() {
 // ===== COMBO MODAL =====
 function openComboModal(combo) {
   currentCombo = combo;
-
-  // Initialize selections with defaults
-  comboSelections = [];
-  for (const slot of combo.slots) {
-    const defaultProduct = slot.products.find(
-      (p) => p.id === slot.default_product_id
-    );
-    for (let i = 0; i < slot.quantity; i++) {
-      // Initialize variable ingredients for this product
-      const variableIngs = [];
-      if (defaultProduct?.ingredients) {
-        defaultProduct.ingredients
-          .filter((ing) => ing.is_variable)
-          .forEach((ing) => {
-            variableIngs.push({
-              id: ing.id,
-              name: ing.name,
-              quantity: ing.default_quantity || 1,
-              pricePerUnit: ing.price_per_unit || 0,
-            });
-          });
-      }
-
-      comboSelections.push({
-        slotId: slot.id,
-        slotName: slot.name,
-        productId: defaultProduct?.id || slot.products[0]?.id || '',
-        productName: defaultProduct?.name || slot.products[0]?.name || '',
-        productPrice: defaultProduct?.price || slot.products[0]?.price || 0,
-        removedIngredients: [],
-        variableIngredients: variableIngs,
-      });
-    }
-  }
+  comboSelections = getDefaultComboSelections(combo);
 
   renderComboModal();
   elements.comboModal.classList.add('active');
@@ -1231,7 +1240,8 @@ function renderComboModal() {
   let selectionIndex = 0;
 
   for (const slot of currentCombo.slots) {
-    for (let i = 0; i < slot.quantity; i++) {
+    const quantity = slot.quantity ?? 1;
+    for (let i = 0; i < quantity; i++) {
       const selection = comboSelections[selectionIndex];
       const selectedProduct = slot.products.find(
         (p) => p.id === selection?.productId
@@ -1243,7 +1253,7 @@ function renderComboModal() {
         }" data-index="${selectionIndex}">
           <div class="combo-slot-header">
             <span class="combo-slot-name">${slot.name}${
-        slot.quantity > 1 ? ` (${i + 1})` : ''
+        quantity > 1 ? ` (${i + 1})` : ''
       }</span>
           </div>
           ${
@@ -1344,30 +1354,8 @@ function renderComboModal() {
         const slot = currentCombo.slots.find((s) => s.id === selection.slotId);
         const product = slot?.products.find((p) => p.id === productId);
 
-        if (product) {
-          // Initialize variable ingredients for new product
-          const variableIngs = [];
-          if (product.ingredients) {
-            product.ingredients
-              .filter((ing) => ing.is_variable)
-              .forEach((ing) => {
-                variableIngs.push({
-                  id: ing.id,
-                  name: ing.name,
-                  quantity: ing.default_quantity || 1,
-                  pricePerUnit: ing.price_per_unit || 0,
-                });
-              });
-          }
-
-          comboSelections[idx] = {
-            ...selection,
-            productId: product.id,
-            productName: product.name,
-            productPrice: product.price,
-            removedIngredients: [],
-            variableIngredients: variableIngs,
-          };
+        if (product && slot) {
+          comboSelections[idx] = buildComboSelection(slot, product);
           renderComboModal();
         }
       });

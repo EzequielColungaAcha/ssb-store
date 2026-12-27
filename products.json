@@ -16,6 +16,14 @@
     "ingredients": []
   },
   {
+    "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+    "name": "Coca-Cola Zero 600cc",
+    "description": "Botella de Coca-Cola Zero de 600cc",
+    "price": 2500,
+    "category": "bebidas",
+    "ingredients": []
+  },
+  {
     "id": "b2882f44-70da-47f1-a98d-fad839ef5252",
     "name": "Fanta 600cc",
     "description": "Botella de Fanta de 600cc",

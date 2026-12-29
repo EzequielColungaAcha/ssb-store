@@ -99,6 +99,12 @@
             "name": "Agua",
             "price": 1500,
             "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
           }
         ]
       }
@@ -199,6 +205,12 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]
@@ -305,6 +317,12 @@
             "name": "Agua",
             "price": 1500,
             "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
           }
         ]
       }
@@ -402,6 +420,12 @@
             "name": "Agua",
             "price": 1500,
             "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
           }
         ]
       }
@@ -494,6 +518,12 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]
@@ -588,6 +618,12 @@
             "name": "Agua",
             "price": 1500,
             "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
           }
         ]
       }
@@ -676,6 +712,12 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]
@@ -766,6 +808,12 @@
             "name": "Agua",
             "price": 1500,
             "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
           }
         ]
       }
@@ -854,6 +902,12 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]
@@ -944,6 +998,12 @@
             "name": "Agua",
             "price": 1500,
             "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
           }
         ]
       }
@@ -1017,12 +1077,6 @@
             "ingredients": []
           },
           {
-            "id": "b2882f44-70da-47f1-a98d-fad839ef5252",
-            "name": "Fanta 600cc",
-            "price": 2500,
-            "ingredients": []
-          },
-          {
             "id": "4f825915-1efb-4831-9e26-186de6cf24fa",
             "name": "Sprite 600cc",
             "price": 2500,
@@ -1032,6 +1086,18 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
+          },
+          {
+            "id": "b2882f44-70da-47f1-a98d-fad839ef5252",
+            "name": "Fanta 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]
@@ -1121,6 +1187,12 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]
@@ -1219,6 +1291,12 @@
             "name": "Agua",
             "price": 1500,
             "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
           }
         ]
       }
@@ -1296,12 +1374,6 @@
             "ingredients": []
           },
           {
-            "id": "b2882f44-70da-47f1-a98d-fad839ef5252",
-            "name": "Fanta 600cc",
-            "price": 2500,
-            "ingredients": []
-          },
-          {
             "id": "4f825915-1efb-4831-9e26-186de6cf24fa",
             "name": "Sprite 600cc",
             "price": 2500,
@@ -1311,6 +1383,18 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
+            "ingredients": []
+          },
+          {
+            "id": "b2882f44-70da-47f1-a98d-fad839ef5252",
+            "name": "Fanta 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]
@@ -1404,6 +1488,12 @@
             "id": "d064e696-5786-4992-beb8-61f01b53836c",
             "name": "Agua",
             "price": 1500,
+            "ingredients": []
+          },
+          {
+            "id": "d80efb07-21e3-46de-aac6-3df9e91c752b",
+            "name": "Coca-Cola Zero 600cc",
+            "price": 2500,
             "ingredients": []
           }
         ]

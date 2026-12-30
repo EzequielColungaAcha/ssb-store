@@ -1,8 +1,8 @@
 // ===== CONFIGURATION =====
 const CONFIG = {
   whatsappNumber: '542241470235',
-  shippingCost: 500,
-  freeShippingThreshold: 45000,
+  shippingCost: 1000,
+  freeShippingThreshold: 60000,
   storeName: 'Súper Smash Burger',
   currency: '$',
   // Maintenance mode configuration
